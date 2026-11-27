@@ -1,9 +1,9 @@
 import React from 'react'
-import { FirstName, LastName } from './App'
+import { FirstName, LastName, Address } from './App'
 const compC = () => {
   return (
     <>
-      <FirstName.Consumer>
+      {/* <FirstName.Consumer>
         {(fname) => {
              return(
             <>
@@ -21,6 +21,33 @@ const compC = () => {
         )
         }}
        
+      </FirstName.Consumer> */}
+      <FirstName.Consumer>
+        {(fname) => {
+          return(
+            <>
+              <LastName.Consumer>
+                {
+                  (lname) => {
+                    return(
+                      <>
+                       <Address.Consumer>
+                        {(add) => {
+                          return(
+                            <> 
+                            <h2>{fname} {lname} lives in {add}</h2>
+                            </>
+                          )
+                        }}
+                       </Address.Consumer>
+                      </>
+                    )
+                  }
+                }
+              </LastName.Consumer>
+            </>
+          )
+        }}
       </FirstName.Consumer>
     </>
   )

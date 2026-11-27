@@ -1,6 +1,6 @@
 import React from 'react'
 import CompB from "./compB";
-const compA = () => {
+const CompA = () => {
   return (
     <>
       <CompB />
@@ -8,4 +8,4 @@ const compA = () => {
   )
 }
 
-export default compA
+export default CompA

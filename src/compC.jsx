@@ -1,6 +1,6 @@
 import React from 'react'
 import { FirstName, LastName, Address } from './App'
-const compC = () => {
+const CompC = () => {
   return (
     <>
       {/* <FirstName.Consumer>
@@ -53,4 +53,4 @@ const compC = () => {
   )
 }
 
-export default compC
+export default CompC

@@ -1,7 +1,7 @@
 import React, { useContext } from "react"
 import { FirstName, LastName, Address } from "./App"
 import CompC from "./compC"
-const compB = () => {
+const CompB = () => {
   // const firstnameContext = useContext(FirstName);
   // const lastnameContext = useContext(LastName);
   // const addressContext = useContext(Address);
@@ -14,4 +14,4 @@ const compB = () => {
   )
 }
 
-export default compB
+export default CompB
